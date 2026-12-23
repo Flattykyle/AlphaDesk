@@ -1,0 +1,8 @@
+# Keys never belong in a repository
+*.pem
+*.key
+AlphaDesk-keys/
+
+# The installer is attached to the GitHub release by hand, never committed
+*.exe
+*.exe.sha256

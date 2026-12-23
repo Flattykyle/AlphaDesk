@@ -27,6 +27,17 @@ If you prefer, open **Settings → Privacy** and switch on **"Open AlphaDesk in 
 
 If the app window cannot open on your PC, AlphaDesk tells you so and opens in your browser instead.
 
+## Current version
+
+| | |
+|---|---|
+| Version | 0.1.0 |
+| File | `AlphaDesk-Setup-0.1.0.exe` |
+| Size | 27,109,916 bytes (25.9 MB) |
+| SHA-256 | `36de7c6efe233c6032b4aa9d174a24398b8bc82272929c21eff89cc7a0bc009d` |
+
+The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
+
 ## Install
 
 1. Open the [latest release](https://github.com/Flattykyle/AlphaDesk/releases/latest) and download `AlphaDesk-Setup-<version>.exe` and `AlphaDesk-Setup-<version>.exe.sha256`.
@@ -37,7 +48,13 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
    Get-Content .\AlphaDesk-Setup-0.1.0.exe.sha256
    ```
 
-   The long string of letters and digits printed by the first line must be the same as the one at the start of the second. If they differ, delete the file and download it again. Do not run it.
+   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.1.0 both must be:
+
+   ```
+   36de7c6efe233c6032b4aa9d174a24398b8bc82272929c21eff89cc7a0bc009d
+   ```
+
+   If they differ, delete the file and download it again. Do not run it.
 3. Run the installer. The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info**, then **Run anyway**. Only do this after the check in step 2 matched.
 4. Follow the installer. It installs for your Windows account only and adds a Start Menu shortcut.
 5. Start AlphaDesk. The first start walks you through four short screens: the notice, a password for AlphaDesk itself, your BRAIN sign-in details, and your time zone.
@@ -85,4 +102,12 @@ Say what you did, what you expected and what happened, and include the AlphaDesk
 
 ## License
 
-See [LICENSE](LICENSE). The licenses of the components shipped with AlphaDesk are in the file `THIRD_PARTY_NOTICES` in the program folder.
+Copyright (c) 2026 Frankline Omollo. All rights reserved.
+
+AlphaDesk is licensed, not sold, under the AlphaDesk End-User License Agreement in [LICENSE](LICENSE). The installer shows the same text before it installs, and the app shows it under **Settings → About**. In short: you may install and use it for your own research; you may not sell, redistribute or modify it; it comes with no warranty. The agreement is governed by the laws of Kenya.
+
+The licenses of the third-party components shipped with AlphaDesk are in the file `THIRD_PARTY_NOTICES` in the program folder.
+
+## Contact
+
+Problems with the app: [Issues](https://github.com/Flattykyle/AlphaDesk/issues) (public: read the warning above first). Anything else, including licensing: smithersfrank5@gmail.com.

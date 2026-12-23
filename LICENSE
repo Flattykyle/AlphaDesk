@@ -1,1 +1,40 @@
-Copyright (c) 2026. All rights reserved. Placeholder: final license terms to be decided before release.
+AlphaDesk End-User License Agreement
+
+Copyright (c) 2026 Frankline Omollo. All rights reserved.
+
+By installing or using AlphaDesk ("the Software") you agree to these terms. If you do not agree, do not install or use it.
+
+1. License
+You may install and use the Software on computers you own or control, for your own research. The Software is licensed to you, not sold. Features marked as paid require a valid license file issued by the copyright holder.
+
+2. What you may not do
+You may not sell, rent, sublicense or redistribute the Software, or share a paid license file with anyone else. You may not modify, reverse engineer or decompile the Software, except where the law gives you that right regardless of this agreement. You may not remove or change its notices. You may share the official download link.
+
+3. Independent tool
+The Software is an independent tool. It is not affiliated with, endorsed by or supported by WorldQuant or WorldQuant BRAIN. "WorldQuant" and "BRAIN" are names of their respective owner and are used only to describe what the Software works with.
+
+4. Your responsibility
+You use the Software with your own BRAIN account and you alone are responsible for following BRAIN's terms of use, your consultant agreement and any other rules that apply to you. The Software sends simulations and reads data only when you tell it to. It never submits alphas and never signs in to BRAIN by itself. Any consequence to your account, standing, payments or results from using the Software is your responsibility.
+
+5. Your data
+The Software runs on your computer. Your BRAIN credentials are stored in your operating system's credential store. Your alphas, expressions, results and account data stay on your computer and are not sent to the copyright holder. The Software contacts the BRAIN service on your behalf and, if update checks are on, reads a public version file; that request carries nothing about you. The app window is drawn by Microsoft's WebView2 component, which may contact Microsoft on its own as Microsoft Edge does; you can switch to your web browser in Settings.
+
+6. No warranty
+The Software is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose, accuracy, and non-infringement. Research results shown by the Software may be wrong or incomplete. Nothing in the Software is financial or investment advice.
+
+7. Limit of liability
+To the fullest extent the law allows, the copyright holder is not liable for any loss or damage arising from the use of, or inability to use, the Software, including loss of data, loss of earnings, account restrictions, or any indirect or consequential loss. Where liability cannot be excluded, it is limited to the amount you paid for the Software in the twelve months before the claim.
+
+8. Updates and changes
+The Software may tell you when a new version is available. New versions may be offered under updated terms, which apply when you install them. Support for older versions may end.
+
+9. Ending this license
+This license ends automatically if you break these terms. When it ends you must stop using the Software and uninstall it. Sections 3, 4, 6 and 7 continue to apply.
+
+10. Third-party components
+The Software includes third-party components under their own licenses, listed in THIRD_PARTY_NOTICES. Those licenses apply to those components.
+
+11. Governing law
+This agreement is governed by the laws of Kenya.
+
+Contact: smithersfrank5@gmail.com
