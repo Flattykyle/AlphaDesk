@@ -1,0 +1,61 @@
+name: Report a problem
+description: Something in AlphaDesk does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public. Do not post credentials, alpha expressions or account data.**
+
+        Never include: your BRAIN email, password or session; alpha expressions, field names from your research, or results; your BRAIN user id; the AlphaDesk database or settings file. Read any log lines before you paste them.
+  - type: checkboxes
+    id: nothing-private
+    attributes:
+      label: Before you send
+      options:
+        - label: This report contains no credentials, no alpha expressions and no account data.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: AlphaDesk version
+      description: Shown at the bottom of the sidebar.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How AlphaDesk is opened
+      options:
+        - In its own window
+        - In my browser
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, one per line. Describe an alpha in words ("a grid of two alphas"), never paste it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Any message AlphaDesk showed, word for word. No credentials, no expressions, no account data.
+    validations:
+      required: true

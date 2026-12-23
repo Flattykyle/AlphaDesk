@@ -1,0 +1,88 @@
+# AlphaDesk
+
+AlphaDesk is a desktop app for Windows that helps a WorldQuant BRAIN consultant organise their own research. It runs on your PC, signs in to BRAIN with your own account when you tell it to, and keeps your simulations, results and notes in one place: grids of alphas to simulate, a results table with BRAIN's checks, correlation and Power Pool counts, and a dashboard of your daily limits.
+
+> **Independent tool. Not affiliated with or endorsed by WorldQuant. You are responsible for following BRAIN's terms of use.**
+
+## What AlphaDesk does not do
+
+- **It never submits alphas.** There is no submit button and no submit code. You submit on the BRAIN website yourself.
+- **It never signs in by itself.** It signs in to BRAIN only when you press "Log in".
+- **It sends nothing about you or your BRAIN account anywhere.** Your results, expressions, fields and sign-in details stay on your PC. AlphaDesk's own code contacts two addresses only: the BRAIN API, and one small file in this repository (`version.json`) to see whether a newer version exists. That check sends no information about you and can be switched off in Settings.
+- **It runs only on your PC.** The app listens on `127.0.0.1` and cannot be reached from another computer.
+
+Your BRAIN email, password and session are kept in Windows Credential Manager, never in a file.
+
+## Privacy note about the app window
+
+AlphaDesk opens in its own window. That window is drawn by WebView2, a part of Windows made by Microsoft. Like Microsoft Edge, WebView2 may contact Microsoft on its own. AlphaDesk sends nothing through it and cannot see or control that connection.
+
+If you prefer, open **Settings → Privacy** and switch on **"Open AlphaDesk in my browser instead of the app window"**. From the next start AlphaDesk opens in your default browser and WebView2 is not started at all.
+
+## Requirements
+
+- Windows 10 or Windows 11, 64-bit, with current Windows updates.
+- A WorldQuant BRAIN consultant account.
+- About 100 MB of disk space. No administrator rights are needed.
+
+If the app window cannot open on your PC, AlphaDesk tells you so and opens in your browser instead.
+
+## Install
+
+1. Open the [latest release](https://github.com/Flattykyle/AlphaDesk/releases/latest) and download `AlphaDesk-Setup-<version>.exe` and `AlphaDesk-Setup-<version>.exe.sha256`.
+2. Check the download (recommended). In PowerShell, in the folder with the two files:
+
+   ```powershell
+   (Get-FileHash .\AlphaDesk-Setup-0.1.0.exe -Algorithm SHA256).Hash.ToLower()
+   Get-Content .\AlphaDesk-Setup-0.1.0.exe.sha256
+   ```
+
+   The long string of letters and digits printed by the first line must be the same as the one at the start of the second. If they differ, delete the file and download it again. Do not run it.
+3. Run the installer. The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info**, then **Run anyway**. Only do this after the check in step 2 matched.
+4. Follow the installer. It installs for your Windows account only and adds a Start Menu shortcut.
+5. Start AlphaDesk. The first start walks you through four short screens: the notice, a password for AlphaDesk itself, your BRAIN sign-in details, and your time zone.
+
+Closing the window keeps AlphaDesk running in the system tray so simulations continue. To stop it, right-click the tray icon and choose **Quit**, or use **Quit AlphaDesk** at the bottom of the sidebar.
+
+## Update
+
+AlphaDesk never downloads or installs anything by itself. When a newer version exists, a banner appears with a link to this page.
+
+1. Quit AlphaDesk (tray icon → Quit).
+2. Download the new installer from the [latest release](https://github.com/Flattykyle/AlphaDesk/releases/latest), check it as above, and run it.
+
+Your data and settings are kept. Before a new version changes the database, AlphaDesk saves a copy of it in the `backups` folder inside the data folder.
+
+## Uninstall
+
+Use **Settings → Apps → Installed apps → AlphaDesk → Uninstall** in Windows. Quit AlphaDesk first.
+
+The uninstaller removes the program folder and the shortcuts, and asks two questions:
+
+- **Your BRAIN sign-in details in Windows Credential Manager:** removed unless you choose to keep them.
+- **Your data folder (database, grids, settings, logs):** kept unless you choose to remove it.
+
+## Where your data lives
+
+- Program: `%LOCALAPPDATA%\Programs\AlphaDesk`
+- Data (database, grids, settings, logs, backups): `%LOCALAPPDATA%\AlphaDeskApp`. Settings shows the exact path.
+- Sign-in details: Windows Credential Manager, under names beginning with `AlphaDeskApp`.
+
+To move to another PC, copy the data folder. Sign-in details are not in it and must be entered again.
+
+## Report a problem
+
+Open an issue here: [Issues](https://github.com/Flattykyle/AlphaDesk/issues).
+
+**Issues are public. Never post any of the following in an issue:**
+
+- your BRAIN email, password, session or any other credentials;
+- alpha expressions, field names from your research, or results;
+- your BRAIN user id or any other account data;
+- the AlphaDesk database or settings file.
+
+Say what you did, what you expected and what happened, and include the AlphaDesk version (bottom of the sidebar) and your Windows version. If a log is needed you will be asked for the relevant lines; read them before you paste them.
+
+## License
+
+See [LICENSE](LICENSE). The licenses of the components shipped with AlphaDesk are in the file `THIRD_PARTY_NOTICES` in the program folder.
