@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
+  "version": "0.2.0",
   "download_page": "https://github.com/Flattykyle/AlphaDesk/releases/latest",
-  "notes": "Settings has its own item in the menu and in the tray menu. If BRAIN rejects your email or password, AlphaDesk now says so plainly, lets you re-enter them, and no longer re-sends rejected details. The session box stays visible on small windows. Installer AlphaDesk-Setup-0.1.1.exe, 27,107,823 bytes, SHA-256 58d1dd718ba47a8fbeff09d7a6c13d1ea5b7ca133f590c394febc23d868cb987. The installer is not code-signed: compare the SHA-256 before you run it.",
+  "notes": "Make a grid without writing code: the new Builder writes it from choices you make in lists, from a pasted list of expressions, or (for SuperAlphas) from ticks. A new Ideas page gives starting ideas in plain words and shows which data you have not used yet. AlphaDesk now warns when a row is a near copy of one you already ran, and when the same formula has been tested in several grids. Installer AlphaDesk-Setup-0.2.0.exe, 27,174,924 bytes, SHA-256 145e6893d0ef2beb77138e6e3df19b08b5ab2a3de231b17ec8fea1ef35bbc37b. The installer is not code-signed: compare the SHA-256 before you run it.",
   "min_supported": "0.1.0"
 }

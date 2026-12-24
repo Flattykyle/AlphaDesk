@@ -2,6 +2,9 @@
 
 AlphaDesk is a desktop app for Windows that helps a WorldQuant BRAIN consultant organise their own research. It runs on your PC, signs in to BRAIN with your own account when you tell it to, and keeps your simulations, results and notes in one place: grids of alphas to simulate, a results table with BRAIN's checks, correlation and Power Pool counts, and a dashboard of your daily limits.
 
+**The Builder (new in 0.2.0): make a grid without writing code.** Say what you expect and why, choose a recipe and fields from lists, and AlphaDesk writes the grid, shows you every row and the code, and saves it for you to run when you choose.
+You can also paste a list of expressions, or build a SuperAlpha grid by ticking rules. The Ideas page offers starting ideas in plain words and shows which data you have not used yet.
+
 > **Independent tool. Not affiliated with or endorsed by WorldQuant. You are responsible for following BRAIN's terms of use.**
 
 ## What AlphaDesk does not do
@@ -31,10 +34,10 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
 
 | | |
 |---|---|
-| Version | 0.1.1 |
-| File | `AlphaDesk-Setup-0.1.1.exe` |
-| Size | 27,107,823 bytes (25.9 MB) |
-| SHA-256 | `58d1dd718ba47a8fbeff09d7a6c13d1ea5b7ca133f590c394febc23d868cb987` |
+| Version | 0.2.0 |
+| File | `AlphaDesk-Setup-0.2.0.exe` |
+| Size | 27,174,924 bytes (25.9 MB) |
+| SHA-256 | `145e6893d0ef2beb77138e6e3df19b08b5ab2a3de231b17ec8fea1ef35bbc37b` |
 
 The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
 
@@ -44,14 +47,14 @@ The installer is **not code-signed**. Windows SmartScreen will warn about it; th
 2. Check the download (recommended). In PowerShell, in the folder with the two files:
 
    ```powershell
-   (Get-FileHash .\AlphaDesk-Setup-0.1.1.exe -Algorithm SHA256).Hash.ToLower()
-   Get-Content .\AlphaDesk-Setup-0.1.1.exe.sha256
+   (Get-FileHash .\AlphaDesk-Setup-0.2.0.exe -Algorithm SHA256).Hash.ToLower()
+   Get-Content .\AlphaDesk-Setup-0.2.0.exe.sha256
    ```
 
-   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.1.1 both must be:
+   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.0 both must be:
 
    ```
-   58d1dd718ba47a8fbeff09d7a6c13d1ea5b7ca133f590c394febc23d868cb987
+   145e6893d0ef2beb77138e6e3df19b08b5ab2a3de231b17ec8fea1ef35bbc37b
    ```
 
    If they differ, delete the file and download it again. Do not run it.
