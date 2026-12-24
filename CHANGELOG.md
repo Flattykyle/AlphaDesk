@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.1
+
+Settings has its own item in the menu and in the tray menu. If BRAIN rejects your email or password, AlphaDesk now says so plainly, lets you re-enter them, and no longer re-sends rejected details. The session box stays visible on small windows.
+
+- File: `AlphaDesk-Setup-0.1.1.exe`, 27,107,823 bytes (25.9 MB)
+- SHA-256: `58d1dd718ba47a8fbeff09d7a6c13d1ea5b7ca133f590c394febc23d868cb987`
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0: quit AlphaDesk from the tray first. Your data and settings are kept.
+
 ## 0.1.0
 
 First release.

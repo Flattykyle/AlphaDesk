@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "download_page": "https://github.com/Flattykyle/AlphaDesk/releases/latest",
-  "notes": "First release. Installer AlphaDesk-Setup-0.1.0.exe, 27,109,916 bytes, SHA-256 36de7c6efe233c6032b4aa9d174a24398b8bc82272929c21eff89cc7a0bc009d. The installer is not code-signed: compare the SHA-256 before you run it.",
+  "notes": "Settings has its own item in the menu and in the tray menu. If BRAIN rejects your email or password, AlphaDesk now says so plainly, lets you re-enter them, and no longer re-sends rejected details. The session box stays visible on small windows. Installer AlphaDesk-Setup-0.1.1.exe, 27,107,823 bytes, SHA-256 58d1dd718ba47a8fbeff09d7a6c13d1ea5b7ca133f590c394febc23d868cb987. The installer is not code-signed: compare the SHA-256 before you run it.",
   "min_supported": "0.1.0"
 }
