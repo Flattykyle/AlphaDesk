@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "download_page": "https://github.com/Flattykyle/AlphaDesk/releases/latest",
-  "notes": "Make a grid without writing code: the new Builder writes it from choices you make in lists, from a pasted list of expressions, or (for SuperAlphas) from ticks. A new Ideas page gives starting ideas in plain words and shows which data you have not used yet. AlphaDesk now warns when a row is a near copy of one you already ran, and when the same formula has been tested in several grids. Installer AlphaDesk-Setup-0.2.0.exe, 27,174,924 bytes, SHA-256 145e6893d0ef2beb77138e6e3df19b08b5ab2a3de231b17ec8fea1ef35bbc37b. The installer is not code-signed: compare the SHA-256 before you run it.",
+  "notes": "Choose how many simulations run at a time, from 1 to 8; AlphaDesk steps down by itself to what BRAIN allows for your account. Today's simulation count now comes from BRAIN itself. Rows you already simulated are reused instead of being sent again. When BRAIN asks you to confirm it's you, AlphaDesk walks you through the check. A new Report a problem button makes a text file you can read and send yourself. The Builder's row limit can be changed in Settings. Installer AlphaDesk-Setup-0.2.1.exe, 27,228,664 bytes, SHA-256 45a380945dbe2676a19cc5b0f2f200f2147ed0d8f33c5c6ec82a68257b2e6568. The installer is not code-signed: compare the SHA-256 before you run it.",
   "min_supported": "0.1.0"
 }

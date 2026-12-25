@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.1
+
+Choose how many simulations run at a time, from 1 to 8; AlphaDesk steps down by itself to what BRAIN allows for your account. Today's simulation count now comes from BRAIN itself. Rows you already simulated are reused instead of being sent again. When BRAIN asks you to confirm it's you, AlphaDesk walks you through the check. A new Report a problem button makes a text file you can read and send yourself. The Builder's row limit can be changed in Settings.
+
+- File: `AlphaDesk-Setup-0.2.1.exe`, 27,228,664 bytes (26.0 MB)
+- SHA-256: `45a380945dbe2676a19cc5b0f2f200f2147ed0d8f33c5c6ec82a68257b2e6568`
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1 or 0.2.0: quit AlphaDesk from the tray first. Your data and settings are kept. This version adds columns to the database; before it does, AlphaDesk saves a copy of the database in the `backups` folder inside the data folder.
+
+- Simulations at a time: choose 1 to 8 when you start a run, with the usual number set in Settings (3 to begin with). If BRAIN allows fewer for your account, AlphaDesk says so on the run, uses that number, and remembers the highest BRAIN has accepted.
+- Today's simulation count from BRAIN: the tile shows how many simulations BRAIN says you have used and have left today, and the time to the reset. AlphaDesk keeps some in reserve (50 to begin with, set in Settings): when the reserve is reached the run pauses, no row fails, and you resume after the reset or after lowering the reserve.
+- Rows already simulated are reused: when a row is the same expression with the same settings as one you already simulated, AlphaDesk uses the stored result and sends nothing. The preview says how many simulations this saves. "Run again" on a row, or one tick for the whole grid, sends it anyway.
+- BRAIN's identity check: when BRAIN asks you to confirm it's you, AlphaDesk shows three steps. Open the verification page (or copy the link to do it on your phone), complete the check there, then press "I've finished". AlphaDesk opens only a page on BRAIN's own address, does not check again by itself, and never stores the link.
+- If BRAIN wants a reCAPTCHA or has locked sign-in for a time, AlphaDesk says so in plain words instead of calling it a wrong password. It never signs in by itself.
+- Report a problem: a button in Settings, in the tray menu and on every error. It makes a text file with the app version, the last log lines and the last error. Emails, passwords, ids, expressions, field, dataset and grid names are replaced by markers before the file is shown. You read it, save it where you choose, and send it yourself. AlphaDesk sends it nowhere.
+- Builder row limit: "Rows in a Builder grid" in Settings, 12 to begin with, 50 at most.
+- The operator limit is now a warning, not a block: AlphaDesk's count is an estimate and BRAIN is the judge, so a row over the limit can still be saved and run.
+
 ## 0.2.0
 
 Make a grid without writing code: the new Builder writes it from choices you make in lists, from a pasted list of expressions, or (for SuperAlphas) from ticks. A new Ideas page gives starting ideas in plain words and shows which data you have not used yet. AlphaDesk now warns when a row is a near copy of one you already ran, and when the same formula has been tested in several grids.
