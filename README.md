@@ -11,6 +11,7 @@ You can also paste a list of expressions, or build a SuperAlpha grid by ticking 
 
 - **It never submits alphas.** There is no submit button and no submit code. You submit on the BRAIN website yourself.
 - **It never signs in by itself.** It signs in to BRAIN only when you press "Log in".
+- **The only thing it can change on your BRAIN account is Osmosis points,** and only when you switch that on in Settings and confirm each list of changes. It is off to begin with.
 - **It sends nothing about you or your BRAIN account anywhere.** Your results, expressions, fields and sign-in details stay on your PC. AlphaDesk's own code contacts two addresses only: the BRAIN API, and one small file in this repository (`version.json`) to see whether a newer version exists. That check sends no information about you and can be switched off in Settings.
 - **It runs only on your PC.** The app listens on `127.0.0.1` and cannot be reached from another computer.
 
@@ -34,10 +35,10 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
 
 | | |
 |---|---|
-| Version | 0.2.1 |
-| File | `AlphaDesk-Setup-0.2.1.exe` |
-| Size | 27,228,664 bytes (26.0 MB) |
-| SHA-256 | `45a380945dbe2676a19cc5b0f2f200f2147ed0d8f33c5c6ec82a68257b2e6568` |
+| Version | 0.2.2 |
+| File | `AlphaDesk-Setup-0.2.2.exe` |
+| Size | 27,336,963 bytes (26.1 MB) |
+| SHA-256 | `fec4d8292754df0f379688fb84b878b603cfd249aff8f52dc4a3099e9d6bad6a` |
 
 The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
 
@@ -47,14 +48,14 @@ The installer is **not code-signed**. Windows SmartScreen will warn about it; th
 2. Check the download (recommended). In PowerShell, in the folder with the two files:
 
    ```powershell
-   (Get-FileHash .\AlphaDesk-Setup-0.2.1.exe -Algorithm SHA256).Hash.ToLower()
-   Get-Content .\AlphaDesk-Setup-0.2.1.exe.sha256
+   (Get-FileHash .\AlphaDesk-Setup-0.2.2.exe -Algorithm SHA256).Hash.ToLower()
+   Get-Content .\AlphaDesk-Setup-0.2.2.exe.sha256
    ```
 
-   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.1 both must be:
+   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.2 both must be:
 
    ```
-   45a380945dbe2676a19cc5b0f2f200f2147ed0d8f33c5c6ec82a68257b2e6568
+   fec4d8292754df0f379688fb84b878b603cfd249aff8f52dc4a3099e9d6bad6a
    ```
 
    If they differ, delete the file and download it again. Do not run it.

@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.2.2
+
+What you type or paste is now kept when you change page or restart AlphaDesk. You can add a second field list to the first, and send fields straight from Datasets. Code is readable in dark mode. The Builder asks for your own reason at step 1. New for Osmosis: your Daily Osmosis Rank and its history, whether each scope counts and when points lock, and an Osmosis Planner that suggests a spread-out list and splits the points. If you switch it on, AlphaDesk can send those points to BRAIN after you confirm. This is the only thing it can change on your account; it never submits alphas.
+
+- File: `AlphaDesk-Setup-0.2.2.exe`, 27,336,963 bytes (26.1 MB)
+- SHA-256: `fec4d8292754df0f379688fb84b878b603cfd249aff8f52dc4a3099e9d6bad6a`
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1, 0.2.0 or 0.2.1: quit AlphaDesk from the tray first. Your data and settings are kept. This version adds tables to the database; before it does, AlphaDesk saves a copy of the database in the `backups` folder inside the data folder.
+
+- Your work is kept: what you type, paste or tick in the Lab, the Builder, the Grids editor, Super, Datasets and Report a problem stays when you change page, press Back, or quit and start AlphaDesk again. The page says "Draft kept". "Clear" empties a box and offers Undo.
+- Add a second field list to the first: "Add another list" under a field box adds the new fields below the ones already there. Nothing in the box is replaced, fields already there are not added twice, and a line that is not a field is shown, not added. A list for another region asks before it is added.
+- Send fields straight from Datasets: tick fields in a dataset and send them to the Lab or the Builder.
+- Code is readable in dark mode: the code editor follows the app's theme, in Dark and in Light.
+- The Builder asks for your own reason at step 1: a library idea sentence left unchanged no longer gets through to step 4. When Next is off, the page says why and where to put it right.
+- Your Daily Osmosis Rank and its history: the rank BRAIN gives you each day, its averages over the last 7 and 28 recorded days, and a chart. One reading a day is kept on your PC. A day at 0 is shown as 0 and left out of the averages.
+- Whether each Osmosis scope counts, and when points lock: a scope counts with exactly 100,000 points on at least 10 alphas, and BRAIN needs 3 scopes that count. AlphaDesk shows each scope, the verdict, and the next lock in your own time zone.
+- Osmosis Planner: from your own submitted alphas of one scope it suggests a spread-out list by rules you can see and switch off, and splits the points so that they add up to exactly 100,000. It says what it could not check. It shows how the list would have done on the PnL you already have, and gives a table to enter on BRAIN by hand.
+- Sending Osmosis points, only if you switch it on: Settings has "Let AlphaDesk send Osmosis points to BRAIN", off to begin with. With it on, the Planner reads the scope again from BRAIN, lists every change, and waits for your tick and your click. Your old points are saved first and "Put back my old points" restores them the same way. If BRAIN refuses a change or does not answer, the sending stops and shows BRAIN's own words; nothing is sent a second time by itself.
+- This is the only thing AlphaDesk can change on your BRAIN account. It never submits alphas, and it never asks for the consultant leaderboard.
+
 ## 0.2.1
 
 Choose how many simulations run at a time, from 1 to 8; AlphaDesk steps down by itself to what BRAIN allows for your account. Today's simulation count now comes from BRAIN itself. Rows you already simulated are reused instead of being sent again. When BRAIN asks you to confirm it's you, AlphaDesk walks you through the check. A new Report a problem button makes a text file you can read and send yourself. The Builder's row limit can be changed in Settings.
