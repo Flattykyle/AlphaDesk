@@ -4,8 +4,8 @@
 
 What you type or paste is now kept when you change page or restart AlphaDesk. You can add a second field list to the first, and send fields straight from Datasets. Code is readable in dark mode. The Builder asks for your own reason at step 1. New for Osmosis: your Daily Osmosis Rank and its history, whether each scope counts and when points lock, and an Osmosis Planner that suggests a spread-out list and splits the points. If you switch it on, AlphaDesk can send those points to BRAIN after you confirm. This is the only thing it can change on your account; it never submits alphas.
 
-- File: `AlphaDesk-Setup-0.2.2.exe`, 27,336,963 bytes (26.1 MB)
-- SHA-256: `fec4d8292754df0f379688fb84b878b603cfd249aff8f52dc4a3099e9d6bad6a`
+- File: `AlphaDesk-Setup-0.2.2.exe`, 27,337,128 bytes (26.1 MB)
+- SHA-256: `9ad4e88cca1240229d640755b53fca09b91c2a838ad577a6980c8d6e9637b1c9`
 - The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
 - Installs over 0.1.0, 0.1.1, 0.2.0 or 0.2.1: quit AlphaDesk from the tray first. Your data and settings are kept. This version adds tables to the database; before it does, AlphaDesk saves a copy of the database in the `backups` folder inside the data folder.
 
