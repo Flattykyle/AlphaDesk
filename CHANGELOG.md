@@ -2,10 +2,10 @@
 
 ## 0.2.2
 
-What you type or paste is now kept when you change page or restart AlphaDesk. You can add a second field list to the first, and send fields straight from Datasets. Code is readable in dark mode. The Builder asks for your own reason at step 1. New for Osmosis: your Daily Osmosis Rank and its history, whether each scope counts and when points lock, and an Osmosis Planner that suggests a spread-out list and splits the points. If you switch it on, AlphaDesk can send those points to BRAIN after you confirm. This is the only thing it can change on your account; it never submits alphas.
+What you type or paste is now kept when you change page or restart AlphaDesk. You can add a second field list to the first, and send fields straight from Datasets. Code is readable in dark mode. The Builder asks for your own reason at step 1. New for Osmosis: your Daily Osmosis Rank and its history, whether each scope counts and when points lock, and an Osmosis Planner that suggests a spread-out list and splits the points. It leaves out alphas you submitted before you became a consultant, because BRAIN does not allow Osmosis points on them. If you switch it on, AlphaDesk can send those points to BRAIN after you confirm. This is the only thing it can change on your account; it never submits alphas.
 
-- File: `AlphaDesk-Setup-0.2.2.exe`, 27,337,128 bytes (26.1 MB)
-- SHA-256: `9ad4e88cca1240229d640755b53fca09b91c2a838ad577a6980c8d6e9637b1c9`
+- File: `AlphaDesk-Setup-0.2.2.exe`, 27,351,783 bytes (26.1 MB)
+- SHA-256: `4097aa3436507dd60fee80f22ecd6a149b45ab16416de260f6113d0cdec39e1c`
 - The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
 - Installs over 0.1.0, 0.1.1, 0.2.0 or 0.2.1: quit AlphaDesk from the tray first. Your data and settings are kept. This version adds tables to the database; before it does, AlphaDesk saves a copy of the database in the `backups` folder inside the data folder.
 
@@ -18,6 +18,8 @@ What you type or paste is now kept when you change page or restart AlphaDesk. Yo
 - Whether each Osmosis scope counts, and when points lock: a scope counts with exactly 100,000 points on at least 10 alphas, and BRAIN needs 3 scopes that count. AlphaDesk shows each scope, the verdict, and the next lock in your own time zone.
 - Osmosis Planner: from your own submitted alphas of one scope it suggests a spread-out list by rules you can see and switch off, and splits the points so that they add up to exactly 100,000. It says what it could not check. It shows how the list would have done on the PnL you already have, and gives a table to enter on BRAIN by hand.
 - Sending Osmosis points, only if you switch it on: Settings has "Let AlphaDesk send Osmosis points to BRAIN", off to begin with. With it on, the Planner reads the scope again from BRAIN, lists every change, and waits for your tick and your click. Your old points are saved first and "Put back my old points" restores them the same way. If BRAIN refuses a change or does not answer, the sending stops and shows BRAIN's own words; nothing is sent a second time by itself.
+- Alphas BRAIN does not pay for are left out of Osmosis: BRAIN does not allow Osmosis points on an alpha you submitted before you became a consultant. The Planner reads the date you became a consultant from BRAIN, leaves those alphas out of every plan, and says so beside each. There is no switch for this rule. The scope verdicts count only alphas that can take points and say how many cannot. If BRAIN still refuses an alpha for this reason, AlphaDesk remembers it on your PC, names it, and offers "Put back my old points" or "Build the plan again without it"; it does not offer to continue into the same refusal. While a scope is half changed, the page shows its present total and that it does not count until it is 100,000 again.
+- The Planner says when it could not check the spread over datasets: when the dataset of more than a fifth of the list is not known on your PC, an amber line says so, and one button loads the Datasets lists for that scope and builds the list again.
 - This is the only thing AlphaDesk can change on your BRAIN account. It never submits alphas, and it never asks for the consultant leaderboard.
 
 ## 0.2.1

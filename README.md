@@ -37,8 +37,8 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
 |---|---|
 | Version | 0.2.2 |
 | File | `AlphaDesk-Setup-0.2.2.exe` |
-| Size | 27,337,128 bytes (26.1 MB) |
-| SHA-256 | `9ad4e88cca1240229d640755b53fca09b91c2a838ad577a6980c8d6e9637b1c9` |
+| Size | 27,351,783 bytes (26.1 MB) |
+| SHA-256 | `4097aa3436507dd60fee80f22ecd6a149b45ab16416de260f6113d0cdec39e1c` |
 
 The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
 
@@ -55,7 +55,7 @@ The installer is **not code-signed**. Windows SmartScreen will warn about it; th
    The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.2 both must be:
 
    ```
-   9ad4e88cca1240229d640755b53fca09b91c2a838ad577a6980c8d6e9637b1c9
+   4097aa3436507dd60fee80f22ecd6a149b45ab16416de260f6113d0cdec39e1c
    ```
 
    If they differ, delete the file and download it again. Do not run it.
