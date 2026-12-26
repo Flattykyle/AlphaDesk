@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.3
+
+"Forgot password?" on the login screen sets a new AlphaDesk password and keeps your work. Send to BRAIN no longer stays off after another scope was sent. Buttons that are off say why. In Datasets you can copy only the ticked fields. The points table has "Tick all". The planner's limit for one dataset follows the length of your list.
+
+- File: `AlphaDesk-Setup-0.2.3.exe`, 27,381,499 bytes (26.1 MB)
+- SHA-256: `56e9f933a3b097c0c6b17cb06e543861f44f9cb355387929dba4c46f0dd3ba91`
+- For Windows computers only. Mac, Linux, Chromebook and phones are not supported yet.
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1, 0.2.0, 0.2.1 or 0.2.2: quit AlphaDesk from the tray first. Your data, your settings, your AlphaDesk password and your saved BRAIN sign-in are kept. Coming from 0.2.2 the database is not changed; coming from an older version tables are added, and AlphaDesk saves a copy of the database in the `backups` folder inside the data folder first.
+
+- "Forgot password?" sets a new AlphaDesk password and keeps your work: the link is under the password box on the login screen. You type RESET to confirm. Your grids, runs, results, settings, drafts and Osmosis backups are kept. The saved BRAIN email, password and session are removed from this PC first, and you enter them again; the authenticator code is switched off. It also works while the login is locked after five wrong tries. Everything happens on your PC: AlphaDesk cannot look a password up, and nothing is sent anywhere.
+- Send to BRAIN no longer stays off after another scope was sent: after you had sent one scope and closed its card, the button stayed off on every other scope, with no reason shown, until AlphaDesk was restarted. A list of changes left open for more than 10 minutes could also make the button disappear. Both are put right.
+- Buttons that are off say why: whenever "Send to BRAIN…" is off, the reason is beside it in plain words, with the button that puts it right or takes you there: the total is not 100,000, fewer than 10 alphas, a date not known, a run or a fetch in progress, signed out of BRAIN, too close to the lock. The other main buttons of the app do the same.
+- Copy only the ticked fields: in a dataset's field list, with one or more fields ticked, "Copy CSV" and "Download CSV" ask "Only the ticked fields" or "All fields shown". Ticks hidden by a filter still count, and the page says so. With nothing ticked the buttons work as before. "Add another list" reads the file either way.
+- "Tick all" in the points table: the planner's "Entered by hand" column has one box that ticks or clears every row. The ticks only help you keep track when you enter points on BRAIN yourself; Send to BRAIN always sends the whole plan. With sending switched on, the ticks are folded away behind "Enter by hand instead".
+- The planner's limit for one dataset follows the length of your list: about 20% of the alphas actually in the list, not of the 25 aimed for. If that would leave fewer than 10 alphas, 10 are kept and the page says the limit could not be met.
+- The window that lists the changes before a send no longer runs out of its frame.
+- AlphaDesk still never submits alphas, and Osmosis points remain the only thing it can change on your BRAIN account, only when you switch that on and confirm.
+
 ## 0.2.2
 
 What you type or paste is now kept when you change page or restart AlphaDesk. You can add a second field list to the first, and send fields straight from Datasets. Code is readable in dark mode. The Builder asks for your own reason at step 1. New for Osmosis: your Daily Osmosis Rank and its history, whether each scope counts and when points lock, and an Osmosis Planner that suggests a spread-out list and splits the points. It leaves out alphas you submitted before you became a consultant, because BRAIN does not allow Osmosis points on them, and the parent of a region-agnostic alpha. If you switch it on, AlphaDesk can send those points to BRAIN after you confirm. This is the only thing it can change on your account; it never submits alphas.
