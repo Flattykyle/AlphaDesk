@@ -5,6 +5,8 @@ AlphaDesk is a desktop app for Windows that helps a WorldQuant BRAIN consultant 
 **The Builder (new in 0.2.0): make a grid without writing code.** Say what you expect and why, choose a recipe and fields from lists, and AlphaDesk writes the grid, shows you every row and the code, and saves it for you to run when you choose.
 You can also paste a list of expressions, or build a SuperAlpha grid by ticking rules. The Ideas page offers starting ideas in plain words and shows which data you have not used yet.
 
+> **Windows only.** AlphaDesk runs on a PC with Windows 10 or Windows 11. It does not run on a Mac, on Linux, on a Chromebook or on a phone or tablet, and there is no version for them. If you do not have a Windows PC, do not download it: the installer will not open.
+
 > **Independent tool. Not affiliated with or endorsed by WorldQuant. You are responsible for following BRAIN's terms of use.**
 
 ## What AlphaDesk does not do
@@ -25,7 +27,7 @@ If you prefer, open **Settings → Privacy** and switch on **"Open AlphaDesk in 
 
 ## Requirements
 
-- Windows 10 or Windows 11, 64-bit, with current Windows updates.
+- A PC with Windows 10 or Windows 11, 64-bit, with current Windows updates. Nothing else: not a Mac, not Linux, not a Chromebook, not a phone or tablet.
 - A WorldQuant BRAIN consultant account.
 - About 100 MB of disk space. No administrator rights are needed.
 
@@ -43,6 +45,8 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
 The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
 
 ## Install
+
+**Before you download: AlphaDesk is for Windows only.** The file is a Windows installer (`.exe`). It does not run on a Mac, on Linux, on a Chromebook or on a phone.
 
 1. Open the [latest release](https://github.com/Flattykyle/AlphaDesk/releases/latest) and download `AlphaDesk-Setup-<version>.exe` and `AlphaDesk-Setup-<version>.exe.sha256`.
 2. Check the download (recommended). In PowerShell, in the folder with the two files:
