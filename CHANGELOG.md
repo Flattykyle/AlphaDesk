@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.2.4
+
+Datasets, field lists and the Builder have an Underutilized filter, and the field CSV has an underutilized column. Copy, Download and Send use only the rows you see, or the ticked ones among them. Star an alpha to keep it in Favorites. Delete grids you no longer need and restore them for 30 days. For vector fields you see the final expression before the run. Results show the theme names from BRAIN's own check. The Osmosis lock time is shown in US Eastern time first.
+
+- File: `AlphaDesk-Setup-0.2.4.exe`, 27,431,463 bytes (26.2 MB)
+- SHA-256: `99e734ff95100f4554d4a216b491190c50c3802ef53328a10207051b8878ba3a`
+- For Windows computers only. Mac, Linux, Chromebook and phones are not supported yet.
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1, 0.2.0, 0.2.1, 0.2.2 or 0.2.3: quit AlphaDesk from the tray first. Your data, your settings, your AlphaDesk password and your saved BRAIN sign-in are kept. This version adds to the database; before it does, AlphaDesk saves a copy of the database in the `backups` folder inside the data folder.
+
+- Datasets, field lists and the Builder have an Underutilized filter, and the field CSV has an underutilized column: choose "All", "Underutilized only" or "Not underutilized". The mark is BRAIN's own, kept with the list on your PC. A list saved before the mark was kept shows "not known" with a Refresh button beside it. Earlier versions had no such filter: "themed" is something else.
+- Copy, Download and Send use only the rows you see, or the ticked ones among them. The button says how many. A ticked row that a filter hides is left out, and the page says so.
+- Star an alpha to keep it in Favorites, on this computer only. Nothing is sent to BRAIN, and BRAIN's own favorite mark is not read or changed. Each BRAIN user has their own list. Signed out of BRAIN you can still read and copy the list, not change it.
+- Delete grids you no longer need. Results are kept, and you can restore a grid for 30 days. A grid whose run is going cannot be deleted until the run has finished or is cancelled.
+- Vector fields: you see the final expression before the run and can choose the operator.
+- Results show the theme names from BRAIN's own check.
+- Osmosis lock time is shown in US Eastern time first, then your own.
+- Fixed: with a simulation reserve set, one extra row could be sent at the start of a day.
+- AlphaDesk still never submits alphas, and Osmosis points remain the only thing it can change on your BRAIN account, only when you switch that on and confirm.
+
 ## 0.2.3
 
 "Forgot password?" on the login screen sets a new AlphaDesk password and keeps your work. Send to BRAIN no longer stays off after another scope was sent. Buttons that are off say why. In Datasets you can copy only the ticked fields. The points table has "Tick all". The planner's limit for one dataset follows the length of your list.

@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "download_page": "https://github.com/Flattykyle/AlphaDesk/releases/latest",
-  "notes": "\"Forgot password?\" on the login screen sets a new AlphaDesk password and keeps your work. Send to BRAIN no longer stays off after another scope was sent. Buttons that are off say why. In Datasets you can copy only the ticked fields. The points table has \"Tick all\". The planner's limit for one dataset follows the length of your list. For Windows computers only. Installer AlphaDesk-Setup-0.2.3.exe, 27,381,499 bytes, SHA-256 56e9f933a3b097c0c6b17cb06e543861f44f9cb355387929dba4c46f0dd3ba91. The installer is not code-signed: compare the SHA-256 before you run it.",
+  "notes": "Datasets, field lists and the Builder have an Underutilized filter, and the field CSV has an underutilized column. Copy, Download and Send use only the rows you see, or the ticked ones among them. Star an alpha to keep it in Favorites. Delete grids you no longer need and restore them for 30 days. For vector fields you see the final expression before the run. Results show the theme names from BRAIN's own check. The Osmosis lock time is shown in US Eastern time first. Fixed: with a simulation reserve set, one extra row could be sent at the start of a day. For Windows computers only. Installer AlphaDesk-Setup-0.2.4.exe, 27,431,463 bytes, SHA-256 99e734ff95100f4554d4a216b491190c50c3802ef53328a10207051b8878ba3a. The installer is not code-signed: compare the SHA-256 before you run it.",
   "min_supported": "0.1.0"
 }
