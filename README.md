@@ -37,10 +37,10 @@ If the app window cannot open on your PC, AlphaDesk tells you so and opens in yo
 
 | | |
 |---|---|
-| Version | 0.2.4 |
-| File | `AlphaDesk-Setup-0.2.4.exe` |
-| Size | 27,431,463 bytes (26.2 MB) |
-| SHA-256 | `99e734ff95100f4554d4a216b491190c50c3802ef53328a10207051b8878ba3a` |
+| Version | 0.2.5 |
+| File | `AlphaDesk-Setup-0.2.5.exe` |
+| Size | 27,476,837 bytes (26.2 MB) |
+| SHA-256 | `2074c3d79d510acb6ca42cf887186b0496f2b8d20e69f9301091c3bbe9592056` |
 
 The installer is **not code-signed**. Windows SmartScreen will warn about it; the steps below show how to check the file and proceed.
 
@@ -52,14 +52,14 @@ The installer is **not code-signed**. Windows SmartScreen will warn about it; th
 2. Check the download (recommended). In PowerShell, in the folder with the two files:
 
    ```powershell
-   (Get-FileHash .\AlphaDesk-Setup-0.2.4.exe -Algorithm SHA256).Hash.ToLower()
-   Get-Content .\AlphaDesk-Setup-0.2.4.exe.sha256
+   (Get-FileHash .\AlphaDesk-Setup-0.2.5.exe -Algorithm SHA256).Hash.ToLower()
+   Get-Content .\AlphaDesk-Setup-0.2.5.exe.sha256
    ```
 
-   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.4 both must be:
+   The long string of letters and digits printed by the first line must be the same as the one at the start of the second, and for version 0.2.5 both must be:
 
    ```
-   99e734ff95100f4554d4a216b491190c50c3802ef53328a10207051b8878ba3a
+   2074c3d79d510acb6ca42cf887186b0496f2b8d20e69f9301091c3bbe9592056
    ```
 
    If they differ, delete the file and download it again. Do not run it.

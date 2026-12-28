@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.5
+
+In the Builder you can use your own templates: type one with $slots, or paste an expression and turn it into a template. You can write your own SuperAlpha selections and combos and test every pairing in one grid. Datasets can send fields straight into your own templates. A note tells you when a row mixes datasets. In Results, a theme that does not match is no longer counted as a failed check, and values below BRAIN's limit are marked.
+
+- File: `AlphaDesk-Setup-0.2.5.exe`, 27,476,837 bytes (26.2 MB)
+- SHA-256: `2074c3d79d510acb6ca42cf887186b0496f2b8d20e69f9301091c3bbe9592056`
+- For Windows computers only. Mac, Linux, Chromebook and phones are not supported yet.
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1, 0.2.0, 0.2.1, 0.2.2, 0.2.3 or 0.2.4: quit AlphaDesk from the tray first. Your data, your settings, your AlphaDesk password and your saved BRAIN sign-in are kept. Over 0.2.4 the database is not changed. Over an older version AlphaDesk adds to the database, and first saves a copy of it in the `backups` folder inside the data folder.
+
+- Builder: use your own templates. Type one with $slots, or paste an expression and turn it into a template.
+- Builder: write your own SuperAlpha selections and combos, and test every pairing in one grid.
+- Datasets can send fields straight into your own templates.
+- A note tells you when a row mixes datasets.
+- Results: a theme that does not match is no longer counted as a failed check, and values below BRAIN's limit are marked.
+- Fixed: the SuperAlpha tab ignored the choice of Selection handling in earlier versions. If you built a SuperAlpha grid there with Non-Zero or Non-NaN, build it again.
+- Fixed: an old draft that cannot be read no longer leaves a page blank.
+- AlphaDesk still never submits alphas, and Osmosis points remain the only thing it can change on your BRAIN account, only when you switch that on and confirm.
+
 ## 0.2.4
 
 Datasets, field lists and the Builder have an Underutilized filter, and the field CSV has an underutilized column. Copy, Download and Send use only the rows you see, or the ticked ones among them. Star an alpha to keep it in Favorites. Delete grids you no longer need and restore them for 30 days. For vector fields you see the final expression before the run. Results show the theme names from BRAIN's own check. The Osmosis lock time is shown in US Eastern time first.
