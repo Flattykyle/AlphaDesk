@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.3.0
+
+Field Scan runs one template over many data fields, in waves, and shows which are worth a closer look. In the Template Lab and the Builder you tick settings instead of typing them, and test several of them in one grid. Results can be grouped by setting. An optional AI helper, off to begin with, is a page where you can chat with the AI you choose, with your own key. The license changed: section 5 covers the AI helper.
+
+- File: `AlphaDesk-Setup-0.3.0.exe`, 27,680,907 bytes (26.4 MB)
+- SHA-256: `d577cd6c4d07910e82213ed10fa802c322ae6cf43bb4bf2f1566a2961a04bc76`
+- For Windows computers only. Mac, Linux, Chromebook and phones are not supported yet.
+- The installer is not code-signed: Windows SmartScreen will warn. Compare the SHA-256 first, then choose **More info**, **Run anyway**. The steps are in the README.
+- Installs over 0.1.0, 0.1.1, 0.2.0, 0.2.1, 0.2.2, 0.2.3, 0.2.4 or 0.2.5: quit AlphaDesk from the tray first. Your data, your settings, your AlphaDesk password and your saved BRAIN sign-in are kept. AlphaDesk adds to the database, and first saves a copy of it in the `backups` folder inside the data folder. Over 0.2.5 nothing you stored is changed: it only adds empty tables for Field Scan and for AI chats.
+- On the first start after the update a note says once that the license changed, with a link to the text.
+
+- Field Scan: run one template over many data fields, in waves, and see which are worth a closer look. A luck line shows what chance alone would give, and the last back-test year stays hidden until you ask for it.
+- Template Lab and Builder: tick settings instead of typing them, and test several neutralizations, decays, truncations and maxTrade in one grid. The Sweep tab is now a tick box in "Build a grid".
+- Results: group by setting.
+- AI helper (optional, off to begin with): a page where you can chat with the AI you choose, with your own key for ChatGPT, Claude, Gemini, Mistral, DeepSeek or Llama (through Groq); answers appear as they are written; choose Quick or Think harder. In a chat, the earlier messages of that chat are sent again with each new message. Buttons in Ideas and the Builder sharpen an idea, find the kind of data it needs, suggest a template, explain a term or argue against your idea. AlphaDesk hides field, dataset and alpha names before anything is sent, and shows you what is sent before it goes. Chats are kept in AlphaDesk's database on your PC, and Settings can delete them.
+- Long template names no longer overlap.
+- One warning per field, not per row, when a normal field is inside a vector operator.
+- The license changed: section 5 covers the AI helper.
+- AlphaDesk still never submits alphas, and Osmosis points remain the only thing it can change on your BRAIN account, only when you switch that on and confirm.
+
 ## 0.2.5
 
 In the Builder you can use your own templates: type one with $slots, or paste an expression and turn it into a template. You can write your own SuperAlpha selections and combos and test every pairing in one grid. Datasets can send fields straight into your own templates. A note tells you when a row mixes datasets. In Results, a theme that does not match is no longer counted as a failed check, and values below BRAIN's limit are marked.
@@ -32,7 +52,7 @@ Datasets, field lists and the Builder have an Underutilized filter, and the fiel
 - Datasets, field lists and the Builder have an Underutilized filter, and the field CSV has an underutilized column: choose "All", "Underutilized only" or "Not underutilized". The mark is BRAIN's own, kept with the list on your PC. A list saved before the mark was kept shows "not known" with a Refresh button beside it. Earlier versions had no such filter: "themed" is something else.
 - Copy, Download and Send use only the rows you see, or the ticked ones among them. The button says how many. A ticked row that a filter hides is left out, and the page says so.
 - Star an alpha to keep it in Favorites, on this computer only. Nothing is sent to BRAIN, and BRAIN's own favorite mark is not read or changed. Each BRAIN user has their own list. Signed out of BRAIN you can still read and copy the list, not change it.
-- Delete grids you no longer need. Results are kept, and you can restore a grid for 30 days. A grid whose run is going cannot be deleted until the run has finished or is cancelled.
+- Delete grids you no longer need. Results are kept, and you can restore a grid for 30 days. A grid whose run is going cannot be deleted until the run has finished or is canceled.
 - Vector fields: you see the final expression before the run and can choose the operator.
 - Results show the theme names from BRAIN's own check.
 - Osmosis lock time is shown in US Eastern time first, then your own.
